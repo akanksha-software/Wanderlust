@@ -1,0 +1,192 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  flex: 1;
+}
+/* Navbar */
+.navbar {
+  height: 5rem;
+  background-color: white;
+}
+
+.fa-compass {
+  color: #fe424d;
+  font-size: 2rem;
+}
+
+.nav-link {
+  color: #222222 !important;
+}
+
+/* Footer */
+.f-info-links a {
+  text-decoration: none;
+  color: #222222;
+}
+
+.f-info-links a:hover {
+  text-decoration: underline;
+}
+
+.f-info-links,
+.f-info-socials,
+.f-info-brand {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.f-info-socials i {
+  font-size: 1.2rem;
+  margin-right: 1rem;
+}
+
+.f-info {
+  text-align: center;
+  height: 8rem;
+  background-color: #ebebeb;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: self-end;
+}
+
+/* Main Container */
+.container {
+  padding-top: 2rem;
+}
+
+/* Cards */
+.listing-card {
+  border: none !important;
+  margin-bottom: 2rem;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.card-img-top {
+  border-radius: 1rem !important;
+  width: 100%;
+  height: 20rem;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 0 !important;
+}
+
+.card-text {
+  font-weight: 400 !important;
+}
+
+.listing-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Card Overlay Effect */
+.card-img-overlay {
+  opacity: 0;
+  transition: 0.2s;
+}
+
+.card-img-overlay:hover {
+  opacity: 0.2;
+  background-color: white;
+}
+
+/* New Listing Form */
+.new-listing-form {
+  max-width: 700px;
+  margin: auto;
+}
+
+.new-listing-heading {
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.add-btn {
+  background-color: #fe424d !important;
+  border: none !important;
+}
+
+.add-btn:hover {
+  background-color: #e63946 !important;
+}
+
+/* Show Page */
+.show-img {
+  height: 30vh;
+  object-fit: cover;
+}
+
+.show-card {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Edit Listing Form */
+
+.edit-listing-form {
+  max-width: 700px;
+  margin: auto;
+}
+
+.edit-listing-heading {
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.edit-btn {
+  background-color: #fe424d !important;
+  border: none !important;
+}
+
+.edit-btn:hover {
+  background-color: #e63946 !important;
+}
+/* Show Page */
+
+.show-card {
+  border: none !important;
+}
+
+.show-img {
+  height: 30vh;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+.show-card-body {
+  padding-left: 0;
+}
+
+.show-card-text {
+  font-size: 1.1rem;
+}
+
+.show-btns {
+  display: flex;
+  gap: 1rem;
+}
+
+.edit-btn {
+  background-color: #fe424d !important;
+  border: none !important;
+}
+
+.delete-btn {
+  background-color: #222222 !important;
+  border: none !important;
+  color: white !important;
+}
